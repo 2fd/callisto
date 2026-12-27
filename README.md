@@ -74,6 +74,9 @@ Nightly uses Xcode-managed Apple Development signing so its secure Keychain auth
 # Build, install to ~/Applications, and launch
 make run
 
+# Build, quit the running nightly if any, and launch the new one
+make restart
+
 # Or just build/install without launching
 make build
 make install
