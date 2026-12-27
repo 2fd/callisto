@@ -311,6 +311,8 @@ xcodebuild -project calendar.xcodeproj -scheme callisto -configuration Debug -de
 
 # Nightly build installed to ~/Applications (bundle id dev.frami.callisto.nightly)
 make run
+# Same, but quits the running nightly first so the new build is the one that opens
+make restart
 ```
 
 `Config.xcconfig` is required and git-ignored — `cp Config.xcconfig.example Config.xcconfig`
