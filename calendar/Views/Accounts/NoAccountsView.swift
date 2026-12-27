@@ -11,18 +11,20 @@ struct NoAccountsView: View {
             } description: {
                 Text("Add a Google account to see your calendar events.")
             } actions: {
-                if onManageAccount != nil {
-                    Button { onManageAccount!() }
-                    label: {
-                        Label("Manage acocunt", systemImage: "person.badge.plus")
+                VStack(spacing: 12) {
+                    if onManageAccount != nil {
+                        Button { onManageAccount!() }
+                        label: {
+                            Label("Manage account", systemImage: "person.badge.plus")
+                        }
+                        .buttonStyle(.borderedProminent)
+                        .controlSize(.regular)
+                        .eventHoverEffect()
                     }
-                    .buttonStyle(.borderedProminent)
-                    .controlSize(.regular)
-                    .eventHoverEffect()
-                }
 
-                Link("Privacy Policy", destination: Links.privacyPolicy)
-                    .font(.caption)
+                    Link("Privacy Policy", destination: Links.privacyPolicy)
+                        .font(.caption)
+                }
             }
             .frame(maxWidth: .infinity, minHeight: 600)
         .padding()
